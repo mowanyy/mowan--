@@ -1,0 +1,223 @@
+/* 墨晚记账 — 全局样式表 */
+
+/* ========== 全局 ========== */
+QWidget {
+    font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+    font-size: 13px;
+    color: #2c3e50;
+}
+
+QMainWindow {
+    background-color: #f5f6fa;
+}
+
+/* ========== 顶部标题栏 ========== */
+#header {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #667eea, stop:1 #764ba2);
+    border-bottom: none;
+}
+#titleLabel {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ========== 导航栏 ========== */
+#navBar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e8e8e8;
+}
+#navBtn {
+    background-color: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 18px;
+    font-size: 13px;
+    color: #555555;
+    font-weight: normal;
+}
+#navBtn:hover {
+    background-color: #f0f0ff;
+    color: #667eea;
+}
+#navBtn:checked {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #667eea, stop:1 #764ba2);
+    color: #ffffff;
+    font-weight: bold;
+}
+#monthLabel {
+    color: #888888;
+    font-size: 12px;
+    padding-right: 10px;
+}
+
+/* ========== 页面标题 ========== */
+#pageTitle {
+    color: #2c3e50;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* ========== 表单卡片 ========== */
+#formCard {
+    background-color: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+}
+#formCard QLabel {
+    font-size: 13px;
+    color: #555555;
+}
+#formCard QLineEdit, #formCard QComboBox, #formCard QDateEdit {
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    padding: 4px 10px;
+    background-color: #fafafa;
+    font-size: 13px;
+}
+#formCard QLineEdit:focus, #formCard QComboBox:focus, #formCard QDateEdit:focus {
+    border: 2px solid #667eea;
+    background-color: #ffffff;
+}
+#formCard QTextEdit {
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    padding: 6px 10px;
+    background-color: #fafafa;
+    font-size: 13px;
+}
+#formCard QTextEdit:focus {
+    border: 2px solid #667eea;
+    background-color: #ffffff;
+}
+
+/* ========== 保存按钮 ========== */
+#saveBtn {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #667eea, stop:1 #764ba2);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+}
+#saveBtn:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #5a6fd6, stop:1 #6a4192);
+}
+#saveBtn:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #4e5fc0, stop:1 #5a3a82);
+}
+
+/* ========== 操作按钮（刷新/导出等） ========== */
+#actionBtn {
+    background-color: #ffffff;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    padding: 4px 14px;
+    font-size: 12px;
+    color: #555555;
+}
+#actionBtn:hover {
+    background-color: #f0f0ff;
+    border-color: #667eea;
+    color: #667eea;
+}
+
+/* ========== 统计摘要 ========== */
+#summaryLabel {
+    font-size: 13px;
+    color: #555555;
+    padding: 6px 10px;
+    background-color: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+}
+
+/* ========== 内容区域 ========== */
+#contentStack {
+    background-color: #f5f6fa;
+}
+
+/* ========== 表格 ========== */
+#expenseTable {
+    background-color: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+    gridline-color: #f0f0f0;
+    selection-background-color: #e8e8ff;
+}
+#expenseTable QHeaderView::section {
+    background-color: #fafafa;
+    border: none;
+    border-bottom: 2px solid #667eea;
+    padding: 8px 6px;
+    font-weight: bold;
+    font-size: 12px;
+    color: #444444;
+}
+#expenseTable::item {
+    padding: 6px 6px;
+}
+#expenseTable::item:alternate {
+    background-color: #fafbfc;
+}
+
+/* ========== 图表卡片 ========== */
+#chartCard {
+    background-color: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* ========== 底部信息 ========== */
+#infoLabel {
+    font-size: 12px;
+    color: #888888;
+    padding: 8px;
+    background-color: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+}
+
+/* ========== 状态栏 ========== */
+#statusBar {
+    background-color: #f0f0f0;
+    border-top: 1px solid #e0e0e0;
+}
+#statusLabel {
+    font-size: 11px;
+    color: #888888;
+}
+
+/* ========== 下拉框弹出列表 ========== */
+QComboBox QAbstractItemView {
+    border: 1px solid #dcdcdc;
+    border-radius: 4px;
+    background-color: #ffffff;
+    selection-background-color: #e8e8ff;
+    selection-color: #333333;
+    padding: 2px;
+}
+
+/* ========== 滚动条 ========== */
+QScrollBar:vertical {
+    background: #f5f5f5;
+    width: 8px;
+    border-radius: 4px;
+}
+QScrollBar::handle:vertical {
+    background: #cccccc;
+    border-radius: 4px;
+    min-height: 30px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #aaaaaa;
+}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
